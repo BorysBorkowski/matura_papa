@@ -1,0 +1,20 @@
+zad. 5.1a
+
+144
+
+
+
+zad. 5.1b
+
+--------
+
+
+
+
+zadanie 5.3
+
+wygrane: 579
+
+przegrane: 452
+
+remisy: 170
